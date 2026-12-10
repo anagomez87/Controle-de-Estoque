@@ -21,6 +21,17 @@
   </style>
 </head>
 <body>
-  <iframe src="https://script.google.com/macros/s/AKfycbzlINio6KsYzXUkxYs-hIWmzF9C02OZ3iMVDC-VMn-0xLFiLGhWK0dSXNx6LqLR46rbNg/exec"></iframe>
+  <iframe id="appFrame"></iframe>
+
+  <script>
+    // URL base de tu aplicación web de Google Apps Script
+    const baseUrl = "PEGA_AQUI_TU_URL_EXEC";
+
+    // Captura cualquier parámetro de la URL de GitHub (por ejemplo: ?reset=abc123)
+    const queryParams = window.location.search;
+
+    // Carga la app en el iframe manteniendo el parámetro reset si existe
+    document.getElementById("appFrame").src = baseUrl + queryParams;
+  </script>
 </body>
 </html>
