@@ -25,7 +25,7 @@
 
   <script>
     // URL base de tu aplicación web de Google Apps Script
-    const baseUrl = "PEGA_AQUI_TU_URL_EXEC";
+    const baseUrl = "https://script.google.com/macros/s/AKfycbwoCLeraxzcV4bcN_XDqg59ogmeRdT2sr8Z0vijbC6WCtXPLscI6ehaJpAZVOWEisW_uA/exec";
 
     // Captura cualquier parámetro de la URL de GitHub (por ejemplo: ?reset=abc123)
     const queryParams = window.location.search;
